@@ -1,7 +1,6 @@
-const API_KEY = "AQ.Ab8RN6JLkRblvYBdf_h3s6N0uIKJAXbvKfO0vn_HrdjUwABpqA";
+const API_KEY = "AQ.Ab8RN6KgBRFSXXe-aKioEbxsdklWbVDde7bl8kQ8T5Wf9jTaKw";
 
-const API_URL =
-    "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent";
+const API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent";
 
 let chatHistory = [];
 let isSending = false;
@@ -41,7 +40,7 @@ const sendMessage = async () => {
             headers: {
                 "Content-Type": "application/json",
                 "x-goog-api-key": API_KEY
-            },
+                },
 
             body: JSON.stringify({
                 contents: chatHistory
