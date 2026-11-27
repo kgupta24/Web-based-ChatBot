@@ -1,5 +1,5 @@
 const API_KEY = "AQ.Ab8RN6JLkRblvYBdf_h3s6N0uIKJAXbvKfO0vn_HrdjUwABpqA";
-const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${API_KEY}`;
+const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent?key=${API_KEY}`;
 let chatHistory = [];
 
 const sendMessage = async () => {
