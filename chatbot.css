@@ -210,3 +210,15 @@ body{
 .logo{
     text-decoration: none;
 }
+
+.message {
+    color: #ffffff !important;
+}
+
+.bot-message {
+    color: #ffffff !important;
+}
+
+.user-message {
+    color: #ffffff !important;
+}
